@@ -3,16 +3,21 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Mail, Phone, MapPin, ExternalLink, Shirt, Users, Scissors, Sparkles } from "lucide-react"
+import { Mail, Phone, MapPin, ExternalLink, Shirt, Users, Scissors, Sparkles, Menu, X } from "lucide-react"
+import { useState } from "react"
 
 export default function BavlivLuxePortfolio() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+
   return (
     <div className="min-h-screen bg-white">
       {/* Navigation */}
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
-        <div className="container mx-auto px-6 py-4">
+        <div className="container mx-auto px-4 sm:px-6 py-4">
           <div className="flex items-center justify-between">
-            <div className="text-2xl font-bold text-gray-900">BAVLIV LUXE</div>
+            <div className="text-xl sm:text-2xl font-bold text-gray-900">BAVLIV LUXE</div>
+            
+            {/* Desktop Navigation */}
             <div className="hidden md:flex space-x-8">
               <Link href="#story" className="text-gray-600 hover:text-gray-900 transition-colors">
                 Our Journey
@@ -27,44 +32,90 @@ export default function BavlivLuxePortfolio() {
                 Contact
               </Link>
             </div>
+
+            {/* Mobile Menu Button */}
+            <button
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="md:hidden p-2 text-gray-600 hover:text-gray-900 transition-colors"
+              aria-label="Toggle mobile menu"
+            >
+              {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </button>
           </div>
+
+          {/* Mobile Navigation */}
+          {mobileMenuOpen && (
+            <div className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-gray-100 shadow-lg">
+              <div className="px-4 py-4 space-y-4">
+                <Link 
+                  href="#story" 
+                  className="block text-gray-600 hover:text-gray-900 transition-colors py-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  Our Journey
+                </Link>
+                <Link 
+                  href="#founders" 
+                  className="block text-gray-600 hover:text-gray-900 transition-colors py-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  Founders
+                </Link>
+                <Link 
+                  href="#services" 
+                  className="block text-gray-600 hover:text-gray-900 transition-colors py-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  Services
+                </Link>
+                <Link 
+                  href="#contact" 
+                  className="block text-gray-600 hover:text-gray-900 transition-colors py-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  Contact
+                </Link>
+              </div>
+            </div>
+          )}
         </div>
       </nav>
 
       {/* Hero Section */}
       <section className="pt-20 pb-24 bg-white relative">
-        <div className="container mx-auto px-6">
-          <div className="grid lg:grid-cols-2 gap-16 items-center min-h-[80vh]">
+        <div className="container mx-auto px-4 sm:px-6">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[70vh] lg:min-h-[80vh]">
             {/* Left Side - Both Founders Together */}
             <div className="text-center lg:text-left order-2 lg:order-1">
-              <div className="relative w-96 h-96 mx-auto lg:mx-0 mb-8">
+              <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 mx-auto lg:mx-0 mb-6 lg:mb-8">
                 <Image
                   src="/images/founders.jpg"
                   alt="Sreenath Mikhael & Hiba Bava - Co-founders of BAVLIV LUXE PRIVATE LIMITED"
                   width={384}
                   height={384}
-                  className="rounded-lg object-cover shadow-2xl"
+                  className="rounded-lg object-cover shadow-2xl w-full h-full"
+                  priority
                 />
               </div>
             </div>
 
             {/* Right Side - Brand Identity */}
-            <div className="text-center lg:text-left order-1 lg:order-2 bg-white p-8 rounded-lg">
-              <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+            <div className="text-center lg:text-left order-1 lg:order-2 bg-white p-4 sm:p-6 lg:p-8 rounded-lg">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 lg:mb-6 leading-tight">
                 BAVLIV LUXE
-                <span className="block text-xl font-normal text-gray-600 mt-2">PRIVATE LIMITED</span>
+                <span className="block text-lg sm:text-xl font-normal text-gray-600 mt-2">PRIVATE LIMITED</span>
               </h1>
-              <div className="space-y-4 mb-8">
-                <h2 className="text-2xl font-bold text-gray-900">Sreenath Mikhael & Hiba Bava</h2>
-                <p className="text-lg text-amber-600 font-semibold">Co-Founders & Creative Directors</p>
-                <p className="text-gray-700 leading-relaxed">
+              <div className="space-y-3 lg:space-y-4 mb-6 lg:mb-8">
+                <h2 className="text-xl sm:text-2xl font-bold text-gray-900">Sreenath Mikhael & Hiba Bava</h2>
+                <p className="text-base sm:text-lg text-amber-600 font-semibold">Co-Founders & Creative Directors</p>
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Premium Fashion Solutions & Bespoke Styling Services specializing in personalized wardrobe styling,
                   tailoring fashion to individuality with precision and professionalism.
                 </p>
               </div>
               <Link href="#legal">
-                <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-3">
-                  <ExternalLink className="mr-2 h-5 w-5" />
+                <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-6 sm:px-8 py-3 w-full sm:w-auto">
+                  <ExternalLink className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
                   View Company Information
                 </Button>
               </Link>
@@ -77,24 +128,24 @@ export default function BavlivLuxePortfolio() {
       </section>
 
       {/* Section Separator */}
-      <div className="bg-gray-50 py-12">
-        <div className="container mx-auto px-6">
+      <div className="bg-gray-50 py-8 sm:py-12">
+        <div className="container mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-center space-x-4">
-            <div className="w-16 h-px bg-gray-300"></div>
-            <div className="w-3 h-3 bg-amber-500 rounded-full"></div>
-            <div className="w-16 h-px bg-gray-300"></div>
+            <div className="w-12 sm:w-16 h-px bg-gray-300"></div>
+            <div className="w-2 sm:w-3 h-2 sm:h-3 bg-amber-500 rounded-full"></div>
+            <div className="w-12 sm:w-16 h-px bg-gray-300"></div>
           </div>
         </div>
       </div>
 
       {/* Our Journey */}
-      <section id="story" className="py-24 bg-gray-900 text-white relative">
+      <section id="story" className="py-16 sm:py-20 lg:py-24 bg-gray-900 text-white relative">
         {/* Top decorative element */}
-        <div className="absolute top-0 left-0 right-0 h-8 bg-gradient-to-b from-gray-800 to-transparent"></div>
-        <div className="container mx-auto px-6">
+        <div className="absolute top-0 left-0 right-0 h-6 sm:h-8 bg-gradient-to-b from-gray-800 to-transparent"></div>
+        <div className="container mx-auto px-4 sm:px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-4xl font-bold mb-12">Our Journey</h2>
-            <div className="text-lg leading-relaxed space-y-6">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-8 sm:mb-12">Our Journey</h2>
+            <div className="text-base sm:text-lg leading-relaxed space-y-4 sm:space-y-6">
               <p>
                 Bavliv Luxe Pvt. Ltd. is not just a fashion entity—it is the creative embodiment of two kindred spirits,
                 <span className="text-amber-400"> Sreenath Mikhael</span> and{" "}
@@ -122,13 +173,13 @@ export default function BavlivLuxePortfolio() {
       </section>
 
       {/* Company Leadership */}
-      <section id="founders" className="py-20 bg-white">
-        <div className="container mx-auto px-6">
-          <h2 className="text-4xl font-bold text-center text-gray-900 mb-16">Company Leadership</h2>
+      <section id="founders" className="py-16 sm:py-20 bg-white">
+        <div className="container mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-12 sm:mb-16">Company Leadership</h2>
           <div className="max-w-6xl mx-auto">
-            <div className="grid lg:grid-cols-3 gap-12 items-center">
+            <div className="grid lg:grid-cols-3 gap-8 lg:gap-12 items-center">
               <div className="lg:col-span-1">
-                <div className="w-full max-w-md mx-auto">
+                <div className="w-full max-w-sm sm:max-w-md mx-auto mb-8 lg:mb-0">
                   <Image
                     src="/images/founders.jpg"
                     alt="Company Directors"
@@ -139,7 +190,7 @@ export default function BavlivLuxePortfolio() {
                 </div>
               </div>
               <div className="lg:col-span-2">
-                <div className="grid md:grid-cols-2 gap-8">
+                <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
                   <Card className="border shadow-lg">
                     <CardContent className="p-6">
                       <h3 className="text-xl font-bold text-gray-900 mb-2">Sreenath Vazhathottil Udayan</h3>
@@ -168,13 +219,13 @@ export default function BavlivLuxePortfolio() {
       </section>
 
       {/* Legal Recognition */}
-      <section id="legal" className="py-20 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <h2 className="text-4xl font-bold text-center text-gray-900 mb-16">Legal Recognition & Registration</h2>
+      <section id="legal" className="py-16 sm:py-20 bg-gray-50">
+        <div className="container mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-12 sm:mb-16">Legal Recognition & Registration</h2>
           <div className="max-w-4xl mx-auto">
             <Card className="border-0 shadow-lg">
-              <CardContent className="p-8">
-                <div className="grid md:grid-cols-2 gap-8">
+              <CardContent className="p-4 sm:p-6 lg:p-8">
+                <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
                   <div className="space-y-4">
                     <div className="flex justify-between items-center border-b pb-2">
                       <span className="font-semibold text-gray-700">Company Name</span>
@@ -223,10 +274,10 @@ export default function BavlivLuxePortfolio() {
       </section>
 
       {/* Services */}
-      <section id="services" className="py-20 bg-white">
-        <div className="container mx-auto px-6">
-          <h2 className="text-4xl font-bold text-center text-gray-900 mb-16">What We Offer</h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <section id="services" className="py-16 sm:py-20 bg-white">
+        <div className="container mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-12 sm:mb-16">What We Offer</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
               <CardContent className="p-6 text-center">
                 <div className="w-16 h-16 mx-auto mb-4 bg-amber-100 rounded-full flex items-center justify-center">
@@ -271,10 +322,10 @@ export default function BavlivLuxePortfolio() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 bg-gray-900 text-white">
-        <div className="container mx-auto px-6">
-          <h2 className="text-4xl font-bold text-center mb-16">Contact Us</h2>
-          <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+      <section id="contact" className="py-16 sm:py-20 bg-gray-900 text-white">
+        <div className="container mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12 sm:mb-16">Contact Us</h2>
+          <div className="grid sm:grid-cols-2 gap-8 sm:gap-12 max-w-4xl mx-auto">
             <div>
               <h3 className="text-2xl font-bold mb-6">Get in Touch</h3>
               <div className="space-y-4">
@@ -339,10 +390,10 @@ export default function BavlivLuxePortfolio() {
       </section>
 
       {/* Footer */}
-      <footer className="py-8 bg-black text-white">
-        <div className="container mx-auto px-6 text-center">
-          <p className="text-gray-400">© 2025 BAVLIV LUXE PRIVATE LIMITED. All rights reserved.</p>
-          <p className="text-sm text-gray-500 mt-2">"Where what you wear, becomes who you are."</p>
+      <footer className="py-6 sm:py-8 bg-black text-white">
+        <div className="container mx-auto px-4 sm:px-6 text-center">
+          <p className="text-sm sm:text-base text-gray-400">© 2025 BAVLIV LUXE PRIVATE LIMITED. All rights reserved.</p>
+          <p className="text-xs sm:text-sm text-gray-500 mt-2">"Where what you wear, becomes who you are."</p>
         </div>
       </footer>
     </div>
