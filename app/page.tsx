@@ -84,13 +84,13 @@ export default function BavlivLuxePortfolio() {
       </nav>
 
       {/* Hero Section */}
-      <section className="min-h-screen bg-gradient-to-br from-white via-gray-50/50 to-white relative flex items-center overflow-hidden">
+      <section className="min-h-[85vh] bg-gradient-to-br from-white via-gray-50/50 to-white relative flex items-center overflow-hidden">
         {/* Background decorative elements */}
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(245,158,11,0.1),transparent_50%)]"></div>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(245,158,11,0.05),transparent_50%)]"></div>
         
         <div className="container mx-auto px-4 sm:px-6 pt-20 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center min-h-[calc(100vh-5rem)]">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center min-h-[calc(85vh-5rem)]">
             {/* Left Side - Both Founders Together */}
             <div className="text-center lg:text-left order-2 lg:order-1 hero-fade-in">
               <div className="relative w-80 h-80 sm:w-[450px] sm:h-[450px] lg:w-[550px] lg:h-[550px] mx-auto lg:mx-0 mb-8 lg:mb-0">
@@ -143,41 +143,12 @@ export default function BavlivLuxePortfolio() {
           </div>
         </div>
         
-        {/* Decorative separator */}
-        <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-gray-50/80 via-gray-50/40 to-transparent"></div>
       </section>
 
-      {/* Section Separator */}
-      <div className="relative py-16 sm:py-20 bg-gradient-to-b from-gray-50/50 to-gray-50">
-        {/* Decorative background elements */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(245,158,11,0.08),transparent_70%)]"></div>
-        
-        <div className="container mx-auto px-4 sm:px-6 relative z-10">
-          <div className="flex flex-col items-center justify-center space-y-6">
-            {/* Main separator line */}
-            <div className="flex items-center justify-center space-x-6 sm:space-x-8">
-              <div className="w-16 sm:w-24 h-px bg-gradient-to-r from-transparent via-gray-300 to-gray-300"></div>
-              <div className="relative">
-                <div className="w-4 h-4 bg-gradient-to-br from-amber-400 to-amber-600 rounded-full shadow-lg"></div>
-                <div className="absolute inset-0 w-4 h-4 bg-amber-300 rounded-full animate-pulse opacity-50"></div>
-              </div>
-              <div className="w-16 sm:w-24 h-px bg-gradient-to-l from-transparent via-gray-300 to-gray-300"></div>
-            </div>
-            
-            {/* Subtle text */}
-            <div className="text-center">
-              <p className="text-sm sm:text-base text-gray-500 font-light tracking-wide">
-                Where luxury meets individuality
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* Our Journey */}
-      <section id="story" className="py-16 sm:py-20 lg:py-24 bg-gray-900 text-white relative">
+      <section id="story" className="py-20 sm:py-24 lg:py-28 bg-gray-900 text-white relative">
         {/* Top decorative element */}
-        <div className="absolute top-0 left-0 right-0 h-6 sm:h-8 bg-gradient-to-b from-gray-800 to-transparent"></div>
+        <div className="absolute top-0 left-0 right-0 h-8 sm:h-12 bg-gradient-to-b from-gray-800 to-transparent"></div>
         <div className="container mx-auto px-4 sm:px-6">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-bold mb-8 sm:mb-12">Our Journey</h2>
