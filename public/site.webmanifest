@@ -1,0 +1,21 @@
+{
+  "name": "BAVLIV LUXE - Premium Fashion Solutions",
+  "short_name": "BAVLIV LUXE",
+  "description": "Luxury fashion solutions and bespoke styling services by Sreenath Mikhael & Hiba Bava",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2937",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["fashion", "lifestyle", "business"],
+  "lang": "en",
+  "dir": "ltr"
+} 
