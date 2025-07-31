@@ -144,16 +144,32 @@ export default function BavlivLuxePortfolio() {
         </div>
         
         {/* Decorative separator */}
-        <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-gray-50 to-transparent"></div>
+        <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-gray-50/80 via-gray-50/40 to-transparent"></div>
       </section>
 
       {/* Section Separator */}
-      <div className="bg-gray-50 py-8 sm:py-12">
-        <div className="container mx-auto px-4 sm:px-6">
-          <div className="flex items-center justify-center space-x-4">
-            <div className="w-12 sm:w-16 h-px bg-gray-300"></div>
-            <div className="w-2 sm:w-3 h-2 sm:h-3 bg-amber-500 rounded-full"></div>
-            <div className="w-12 sm:w-16 h-px bg-gray-300"></div>
+      <div className="relative py-16 sm:py-20 bg-gradient-to-b from-gray-50/50 to-gray-50">
+        {/* Decorative background elements */}
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(245,158,11,0.08),transparent_70%)]"></div>
+        
+        <div className="container mx-auto px-4 sm:px-6 relative z-10">
+          <div className="flex flex-col items-center justify-center space-y-6">
+            {/* Main separator line */}
+            <div className="flex items-center justify-center space-x-6 sm:space-x-8">
+              <div className="w-16 sm:w-24 h-px bg-gradient-to-r from-transparent via-gray-300 to-gray-300"></div>
+              <div className="relative">
+                <div className="w-4 h-4 bg-gradient-to-br from-amber-400 to-amber-600 rounded-full shadow-lg"></div>
+                <div className="absolute inset-0 w-4 h-4 bg-amber-300 rounded-full animate-pulse opacity-50"></div>
+              </div>
+              <div className="w-16 sm:w-24 h-px bg-gradient-to-l from-transparent via-gray-300 to-gray-300"></div>
+            </div>
+            
+            {/* Subtle text */}
+            <div className="text-center">
+              <p className="text-sm sm:text-base text-gray-500 font-light tracking-wide">
+                Where luxury meets individuality
+              </p>
+            </div>
           </div>
         </div>
       </div>
