@@ -83,76 +83,16 @@ export default function BavlivLuxePortfolio() {
         </div>
       </nav>
 
-      {/* Hero Section */}
-      <section className="min-h-[70vh] bg-gradient-to-br from-white via-gray-50/50 to-white relative flex items-center overflow-hidden">
-        {/* Background decorative elements */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(245,158,11,0.1),transparent_50%)]"></div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(245,158,11,0.05),transparent_50%)]"></div>
-        
-        <div className="container mx-auto px-4 sm:px-6 pt-20 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[calc(70vh-5rem)]">
-            {/* Left Side - Both Founders Together */}
-            <div className="text-center lg:text-left order-2 lg:order-1 hero-fade-in">
-              <div className="relative w-80 h-80 sm:w-[450px] sm:h-[450px] lg:w-[550px] lg:h-[550px] mx-auto lg:mx-0 mb-8 lg:mb-0">
-                {/* Decorative frame */}
-                <div className="absolute -inset-4 bg-gradient-to-br from-amber-400/20 to-amber-600/20 rounded-2xl blur-xl"></div>
-                <div className="relative">
-                  <Image
-                    src="/images/founders.jpg"
-                    alt="Sreenath Mikhael & Hiba Bava - Co-founders of BAVLIV LUXE PRIVATE LIMITED"
-                    width={550}
-                    height={550}
-                    className="rounded-2xl object-cover shadow-2xl w-full h-full border-4 border-white/20"
-                    priority
-                  />
-                  {/* Subtle overlay for depth */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-2xl"></div>
-                </div>
-              </div>
-            </div>
 
-            {/* Right Side - Brand Identity */}
-            <div className="text-center lg:text-left order-1 lg:order-2 bg-white/90 glass-effect p-6 sm:p-8 lg:p-10 rounded-2xl shadow-2xl border border-white/20 hero-fade-in" style={{animationDelay: '0.2s'}}>
-              {/* Decorative accent */}
-              <div className="absolute -top-2 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-amber-400 to-amber-600 rounded-full"></div>
-              
-              <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-gray-900 mb-6 lg:mb-8 leading-tight">
-                BAVLIV LUXE
-                <span className="block text-lg sm:text-xl lg:text-2xl font-light text-gray-600 mt-3">PRIVATE LIMITED</span>
-                <span className="block text-sm sm:text-base lg:text-lg font-medium text-amber-600 mt-2 tracking-wide">Premium Fashion Solutions</span>
-              </h1>
-              
-              <div className="space-y-4 lg:space-y-6 mb-8 lg:mb-10">
-                <div>
-                  <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 mb-2">Sreenath Mikhael & Hiba Bava</h2>
-                  <p className="text-base sm:text-lg lg:text-xl text-amber-600 font-semibold tracking-wide">Co-Founders & Creative Directors</p>
-                </div>
-                <p className="text-sm sm:text-base lg:text-lg text-gray-700 leading-relaxed max-w-2xl">
-                  Premium Fashion Solutions & Bespoke Styling Services specializing in personalized wardrobe styling,
-                  tailoring fashion to individuality with precision and professionalism.
-                </p>
-              </div>
-              
-              <Link href="#legal">
-                <Button size="lg" className="bg-gradient-to-r from-gray-900 to-gray-800 hover:from-gray-800 hover:to-gray-700 text-white px-8 sm:px-10 py-4 text-base font-semibold w-full sm:w-auto shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
-                  <ExternalLink className="mr-3 h-4 w-4" />
-                  View Company Information
-                </Button>
-              </Link>
-            </div>
-          </div>
-        </div>
-        
-      </section>
 
       {/* Our Journey */}
-      <section id="story" className="py-20 sm:py-24 lg:py-28 bg-gray-900 text-white relative">
+      <section id="story" className="pt-24 py-12 sm:py-16 lg:py-20 bg-gray-900 text-white relative">
         {/* Top decorative element */}
-        <div className="absolute top-0 left-0 right-0 h-8 sm:h-12 bg-gradient-to-b from-gray-800 to-transparent"></div>
+        <div className="absolute top-0 left-0 right-0 h-6 sm:h-8 bg-gradient-to-b from-gray-800 to-transparent"></div>
         <div className="container mx-auto px-4 sm:px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-8 sm:mb-12">Our Journey</h2>
-            <div className="text-base sm:text-lg leading-relaxed space-y-4 sm:space-y-6">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="text-2xl sm:text-3xl font-bold mb-6 sm:mb-8">Our Journey</h2>
+            <div className="text-sm sm:text-base leading-relaxed space-y-3 sm:space-y-4">
               <p>
                 Bavliv Luxe Pvt. Ltd. is not just a fashion entity—it is the creative embodiment of two kindred spirits,
                 <span className="text-amber-400"> Sreenath Mikhael</span> and{" "}
