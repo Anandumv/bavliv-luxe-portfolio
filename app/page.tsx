@@ -336,8 +336,8 @@ export default function BavlivLuxePortfolio() {
                   <MapPin className="h-5 w-5 text-amber-400 mr-3" />
                   <div>
                     <p className="font-semibold">Studio Address</p>
-                    <p className="text-gray-300">Tower 2, Nanma One, Silversand Island</p>
-                    <p className="text-gray-300">Vyttila, Kochi – 682019</p>
+                    <p className="text-gray-300">KC Abraham Master Rd, Panampilly Nagar</p>
+                    <p className="text-gray-300">Ernakulam, Kochi, Kerala 682036</p>
                   </div>
                 </div>
                 <div className="flex items-center">
