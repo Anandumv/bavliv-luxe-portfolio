@@ -89,32 +89,15 @@ export default function BavlivLuxePortfolio() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[70vh] lg:min-h-[80vh]">
             {/* Left Side - Both Founders Together */}
             <div className="text-center lg:text-left order-2 lg:order-1">
-              <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 mx-auto lg:mx-0 mb-6 lg:mb-8">
-                {/* Luxury frame effect */}
-                <div className="absolute inset-0 bg-gradient-to-br from-amber-500/20 to-transparent rounded-lg"></div>
-                <div className="absolute inset-0 border-2 border-amber-500/30 rounded-lg"></div>
-                
+              <div className="relative w-full max-w-md mx-auto lg:mx-0 mb-6 lg:mb-8">
                 <Image
                   src="/images/founders.jpg"
                   alt="Sreenath Mikhael & Hiba Bava - Co-founders of BAVLIV LUXE PRIVATE LIMITED"
-                  width={384}
-                  height={384}
-                  className="rounded-lg object-cover shadow-2xl w-full h-full relative z-10"
+                  width={800}
+                  height={600}
+                  className="rounded-lg object-contain shadow-2xl w-full h-auto"
                   priority
                 />
-                
-                {/* Luxury overlay elements */}
-                <div className="absolute top-4 right-4 z-20">
-                  <div className="w-3 h-3 bg-amber-500 rounded-full shadow-lg"></div>
-                </div>
-                <div className="absolute bottom-4 left-4 z-20">
-                  <div className="w-2 h-8 bg-amber-500 rounded-full shadow-lg"></div>
-                </div>
-                
-                {/* Professional caption overlay */}
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 rounded-b-lg">
-                  <p className="text-white text-xs sm:text-sm font-light">Co-Founders & Creative Directors</p>
-                </div>
               </div>
             </div>
 
@@ -132,31 +115,13 @@ export default function BavlivLuxePortfolio() {
                   Premium Fashion Solutions & Bespoke Styling Services specializing in personalized wardrobe styling,
                   tailoring fashion to individuality with precision and professionalism.
                 </p>
-                
-                {/* Luxury fashion highlights */}
-                <div className="flex flex-wrap gap-2 mt-4">
-                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-amber-100 text-amber-800">
-                    ✨ Bespoke Tailoring
-                  </span>
-                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-gray-100 text-gray-800">
-                    🎨 Personal Styling
-                  </span>
-                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-amber-100 text-amber-800">
-                    👔 Luxury Tuxedos
-                  </span>
-                </div>
               </div>
-                              <Link href="#legal">
-                  <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-6 sm:px-8 py-3 w-full sm:w-auto">
-                    <ExternalLink className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
-                    View Company Information
-                  </Button>
-                </Link>
-                
-                {/* Professional styling note */}
-                <div className="mt-4 text-xs text-gray-500 italic">
-                  * Professional styling consultation available for all photography sessions
-                </div>
+              <Link href="#legal">
+                <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-6 sm:px-8 py-3 w-full sm:w-auto">
+                  <ExternalLink className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                  View Company Information
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -218,24 +183,13 @@ export default function BavlivLuxePortfolio() {
             <div className="grid lg:grid-cols-3 gap-8 lg:gap-12 items-center">
               <div className="lg:col-span-1">
                 <div className="w-full max-w-sm sm:max-w-md mx-auto mb-8 lg:mb-0">
-                  <div className="relative">
-                    {/* Luxury frame effect */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-amber-500/10 to-transparent rounded-lg"></div>
-                    <div className="absolute inset-0 border border-amber-500/20 rounded-lg"></div>
-                    
-                    <Image
-                      src="/images/founders.jpg"
-                      alt="Company Directors"
-                      width={400}
-                      height={400}
-                      className="rounded-lg object-cover shadow-lg w-full h-auto relative z-10"
-                    />
-                    
-                    {/* Elegant corner accent */}
-                    <div className="absolute top-2 right-2 z-20">
-                      <div className="w-2 h-2 bg-amber-500 rounded-full"></div>
-                    </div>
-                  </div>
+                  <Image
+                    src="/images/founders.jpg"
+                    alt="Company Directors"
+                    width={800}
+                    height={600}
+                    className="rounded-lg object-contain shadow-lg w-full h-auto"
+                  />
                 </div>
               </div>
               <div className="lg:col-span-2">
