@@ -1,0 +1,350 @@
+import Image from "next/image"
+import Link from "next/link"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
+import { Mail, Phone, MapPin, ExternalLink, Shirt, Users, Scissors, Sparkles } from "lucide-react"
+
+export default function BavlivLuxePortfolio() {
+  return (
+    <div className="min-h-screen bg-white">
+      {/* Navigation */}
+      <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
+        <div className="container mx-auto px-6 py-4">
+          <div className="flex items-center justify-between">
+            <div className="text-2xl font-bold text-gray-900">BAVLIV LUXE</div>
+            <div className="hidden md:flex space-x-8">
+              <Link href="#story" className="text-gray-600 hover:text-gray-900 transition-colors">
+                Our Journey
+              </Link>
+              <Link href="#founders" className="text-gray-600 hover:text-gray-900 transition-colors">
+                Founders
+              </Link>
+              <Link href="#services" className="text-gray-600 hover:text-gray-900 transition-colors">
+                Services
+              </Link>
+              <Link href="#contact" className="text-gray-600 hover:text-gray-900 transition-colors">
+                Contact
+              </Link>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="pt-20 pb-24 bg-white relative">
+        <div className="container mx-auto px-6">
+          <div className="grid lg:grid-cols-2 gap-16 items-center min-h-[80vh]">
+            {/* Left Side - Both Founders Together */}
+            <div className="text-center lg:text-left order-2 lg:order-1">
+              <div className="relative w-96 h-96 mx-auto lg:mx-0 mb-8">
+                <Image
+                  src="/images/founders.jpg"
+                  alt="Sreenath Mikhael & Hiba Bava - Co-founders of BAVLIV LUXE PRIVATE LIMITED"
+                  width={384}
+                  height={384}
+                  className="rounded-lg object-cover shadow-2xl"
+                />
+              </div>
+            </div>
+
+            {/* Right Side - Brand Identity */}
+            <div className="text-center lg:text-left order-1 lg:order-2 bg-white p-8 rounded-lg">
+              <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                BAVLIV LUXE
+                <span className="block text-xl font-normal text-gray-600 mt-2">PRIVATE LIMITED</span>
+              </h1>
+              <div className="space-y-4 mb-8">
+                <h2 className="text-2xl font-bold text-gray-900">Sreenath Mikhael & Hiba Bava</h2>
+                <p className="text-lg text-amber-600 font-semibold">Co-Founders & Creative Directors</p>
+                <p className="text-gray-700 leading-relaxed">
+                  Premium Fashion Solutions & Bespoke Styling Services specializing in personalized wardrobe styling,
+                  tailoring fashion to individuality with precision and professionalism.
+                </p>
+              </div>
+              <Link href="#legal">
+                <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-3">
+                  <ExternalLink className="mr-2 h-5 w-5" />
+                  View Company Information
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+        
+        {/* Decorative separator */}
+        <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-gray-50 to-transparent"></div>
+      </section>
+
+      {/* Section Separator */}
+      <div className="bg-gray-50 py-12">
+        <div className="container mx-auto px-6">
+          <div className="flex items-center justify-center space-x-4">
+            <div className="w-16 h-px bg-gray-300"></div>
+            <div className="w-3 h-3 bg-amber-500 rounded-full"></div>
+            <div className="w-16 h-px bg-gray-300"></div>
+          </div>
+        </div>
+      </div>
+
+      {/* Our Journey */}
+      <section id="story" className="py-24 bg-gray-900 text-white relative">
+        {/* Top decorative element */}
+        <div className="absolute top-0 left-0 right-0 h-8 bg-gradient-to-b from-gray-800 to-transparent"></div>
+        <div className="container mx-auto px-6">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-4xl font-bold mb-12">Our Journey</h2>
+            <div className="text-lg leading-relaxed space-y-6">
+              <p>
+                Bavliv Luxe Pvt. Ltd. is not just a fashion entity—it is the creative embodiment of two kindred spirits,
+                <span className="text-amber-400"> Sreenath Mikhael</span> and{" "}
+                <span className="text-amber-400">Hiba Bava</span>, who crossed paths during their formative years in
+                fashion education.
+              </p>
+              <p>
+                What began as a shared curiosity for aesthetics soon evolved into a profound camaraderie rooted in
+                craftsmanship, design philosophy, and a mutual obsession for individuality in style.
+              </p>
+              <p className="text-amber-400 font-semibold">
+                Bavliv is their brainchild—born out of passion, refined through vision, and built with precision.
+              </p>
+              <p>
+                At Bavliv, we offer wardrobe consultation, fashion customization, and personal styling tailored
+                meticulously to each client's lifestyle, physique, skin tone, and aspirations.
+              </p>
+              <p className="text-xl font-light italic">
+                We exist at the intersection of luxury, identity, and expression—where silhouettes empower, fabrics
+                speak, and the wearer always comes first.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Company Leadership */}
+      <section id="founders" className="py-20 bg-white">
+        <div className="container mx-auto px-6">
+          <h2 className="text-4xl font-bold text-center text-gray-900 mb-16">Company Leadership</h2>
+          <div className="max-w-6xl mx-auto">
+            <div className="grid lg:grid-cols-3 gap-12 items-center">
+              <div className="lg:col-span-1">
+                <div className="w-full max-w-md mx-auto">
+                  <Image
+                    src="/images/founders.jpg"
+                    alt="Company Directors"
+                    width={400}
+                    height={400}
+                    className="rounded-lg object-cover shadow-lg w-full h-auto"
+                  />
+                </div>
+              </div>
+              <div className="lg:col-span-2">
+                <div className="grid md:grid-cols-2 gap-8">
+                  <Card className="border shadow-lg">
+                    <CardContent className="p-6">
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">Sreenath Vazhathottil Udayan</h3>
+                      <p className="text-amber-600 mb-4 font-semibold">Director</p>
+                      <p className="text-gray-600 text-sm leading-relaxed">
+                        Experienced fashion professional specializing in bespoke tailoring, wardrobe consultation, and
+                        luxury fashion design with expertise in personalized styling solutions.
+                      </p>
+                    </CardContent>
+                  </Card>
+                  <Card className="border shadow-lg">
+                    <CardContent className="p-6">
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">Menoth Bava Hiba Shafna</h3>
+                      <p className="text-amber-600 mb-4 font-semibold">Director</p>
+                      <p className="text-gray-600 text-sm leading-relaxed">
+                        Fashion stylist and business strategist with expertise in personalized styling and luxury
+                        fashion curation, focusing on client transformation and wardrobe optimization.
+                      </p>
+                    </CardContent>
+                  </Card>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Legal Recognition */}
+      <section id="legal" className="py-20 bg-gray-50">
+        <div className="container mx-auto px-6">
+          <h2 className="text-4xl font-bold text-center text-gray-900 mb-16">Legal Recognition & Registration</h2>
+          <div className="max-w-4xl mx-auto">
+            <Card className="border-0 shadow-lg">
+              <CardContent className="p-8">
+                <div className="grid md:grid-cols-2 gap-8">
+                  <div className="space-y-4">
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">Company Name</span>
+                      <span className="text-gray-900">BAVLIV LUXE PRIVATE LIMITED</span>
+                    </div>
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">GSTIN</span>
+                      <Badge variant="secondary">32AANCB3472F1ZT</Badge>
+                    </div>
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">Udyam Registration</span>
+                      <Badge variant="secondary">UDYAM-KL-02-0122379</Badge>
+                    </div>
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">Enterprise Type</span>
+                      <span className="text-gray-900">Micro</span>
+                    </div>
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">Major Activity</span>
+                      <span className="text-gray-900">Manufacturing</span>
+                    </div>
+                  </div>
+                  <div className="space-y-4">
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">Date of Incorporation</span>
+                      <span className="text-gray-900">10/03/2025</span>
+                    </div>
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">Commencement</span>
+                      <span className="text-gray-900">10/03/2025</span>
+                    </div>
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">MSME DIC</span>
+                      <span className="text-gray-900">ERNAKULAM (KERALA)</span>
+                    </div>
+                    <div className="flex justify-between items-center border-b pb-2">
+                      <span className="font-semibold text-gray-700">PAN</span>
+                      <Badge variant="secondary">AANCB3472F</Badge>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-20 bg-white">
+        <div className="container mx-auto px-6">
+          <h2 className="text-4xl font-bold text-center text-gray-900 mb-16">What We Offer</h2>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-amber-100 rounded-full flex items-center justify-center">
+                  <Shirt className="h-8 w-8 text-amber-600" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Custom Wedding Tuxedos</h3>
+                <p className="text-gray-600">Bespoke tuxedos tailored to perfection for your special day</p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-amber-100 rounded-full flex items-center justify-center">
+                  <Users className="h-8 w-8 text-amber-600" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Personal Wardrobe Consulting</h3>
+                <p className="text-gray-600">Comprehensive styling based on lifestyle, physique, and skin tone</p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-amber-100 rounded-full flex items-center justify-center">
+                  <Scissors className="h-8 w-8 text-amber-600" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Made-to-measure Garments</h3>
+                <p className="text-gray-600">Precision-crafted clothing that fits your unique measurements</p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-amber-100 rounded-full flex items-center justify-center">
+                  <Sparkles className="h-8 w-8 text-amber-600" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Seasonal Wardrobe Curation</h3>
+                <p className="text-gray-600">Curated capsule collections for every season and occasion</p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="py-20 bg-gray-900 text-white">
+        <div className="container mx-auto px-6">
+          <h2 className="text-4xl font-bold text-center mb-16">Contact Us</h2>
+          <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+            <div>
+              <h3 className="text-2xl font-bold mb-6">Get in Touch</h3>
+              <div className="space-y-4">
+                <div className="flex items-center">
+                  <MapPin className="h-5 w-5 text-amber-400 mr-3" />
+                  <div>
+                    <p className="font-semibold">Studio Address</p>
+                    <p className="text-gray-300">Tower 2, Nanma One, Silversand Island</p>
+                    <p className="text-gray-300">Vyttila, Kochi – 682019</p>
+                  </div>
+                </div>
+                <div className="flex items-center">
+                  <Phone className="h-5 w-5 text-amber-400 mr-3" />
+                  <div>
+                    <p className="font-semibold">Phone</p>
+                    <p className="text-gray-300">+91 8129749065</p>
+                    <p className="text-gray-300">+91 8075516338</p>
+                  </div>
+                </div>
+                <div className="flex items-center">
+                  <Mail className="h-5 w-5 text-amber-400 mr-3" />
+                  <div>
+                    <p className="font-semibold">Email</p>
+                    <p className="text-gray-300">sreenathmikhael@gmail.com</p>
+                    <p className="text-gray-300">info@bavlivluxe.com</p>
+                    <p className="text-gray-300">bavlivluxe@gmail.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 className="text-2xl font-bold mb-6">Business Details</h3>
+              <Card className="bg-gray-800 border-gray-700">
+                <CardContent className="p-6">
+                  <div className="space-y-3">
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Account Name</span>
+                      <span className="text-white">DANY WENS LLP</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Account Number</span>
+                      <span className="text-white">50200110173500</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Bank</span>
+                      <span className="text-white">HDFC Bank Ltd.</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Branch</span>
+                      <span className="text-white">Thiruvillamala</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">IFSC Code</span>
+                      <Badge variant="secondary">HDFC0001551</Badge>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="py-8 bg-black text-white">
+        <div className="container mx-auto px-6 text-center">
+          <p className="text-gray-400">© 2025 BAVLIV LUXE PRIVATE LIMITED. All rights reserved.</p>
+          <p className="text-sm text-gray-500 mt-2">"Where what you wear, becomes who you are."</p>
+        </div>
+      </footer>
+    </div>
+  )
+}
