@@ -92,7 +92,7 @@ export default function BavlivLuxePortfolio() {
               <div className="relative w-full max-w-md mx-auto lg:mx-0 mb-6 lg:mb-8">
                 <Image
                   src="/images/founders.jpg"
-                  alt="Sreenath Mikhael & Hiba Bava - Co-founders of BAVLIV LUXE PRIVATE LIMITED"
+                  alt="SREENATH MIKHAEL & HIBA BAVA - Co-founders of BAVLIV LUXE PRIVATE LIMITED"
                   width={800}
                   height={600}
                   className="rounded-lg object-contain shadow-2xl w-full h-auto"
@@ -109,8 +109,8 @@ export default function BavlivLuxePortfolio() {
                 <span className="block text-sm sm:text-base font-light text-amber-600 mt-1">Premium Fashion Solutions</span>
               </h1>
               <div className="space-y-3 lg:space-y-4 mb-6 lg:mb-8">
-                <h2 className="text-xl sm:text-2xl font-bold text-gray-900">Sreenath Mikhael & Hiba Bava</h2>
-                <p className="text-base sm:text-lg text-amber-600 font-semibold">Co-Founders & Creative Directors</p>
+                <h2 className="text-xl sm:text-2xl font-bold text-gray-900 font-sans">SREENATH MIKHAEL & HIBA BAVA</h2>
+                <p className="text-base sm:text-lg text-amber-600 font-semibold font-sans">Co-Founders & Creative Directors</p>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Premium Fashion Solutions & Bespoke Styling Services specializing in personalized wardrobe styling,
                   tailoring fashion to individuality with precision and professionalism.
@@ -151,8 +151,8 @@ export default function BavlivLuxePortfolio() {
             <div className="text-base sm:text-lg leading-relaxed space-y-4 sm:space-y-6">
               <p>
                 Bavliv Luxe Pvt. Ltd. is not just a fashion entity—it is the creative embodiment of two kindred spirits,
-                <span className="text-amber-400"> Sreenath Mikhael</span> and{" "}
-                <span className="text-amber-400">Hiba Bava</span>, who crossed paths during their formative years in
+                <span className="text-amber-400 font-sans"> SREENATH MIKHAEL</span> and{" "}
+                <span className="text-amber-400 font-sans">HIBA BAVA</span>, who crossed paths during their formative years in
                 fashion education.
               </p>
               <p>
@@ -185,7 +185,7 @@ export default function BavlivLuxePortfolio() {
                 <div className="w-full max-w-sm sm:max-w-md mx-auto mb-8 lg:mb-0">
                   <Image
                     src="/images/founders.jpg"
-                    alt="Company Directors"
+                    alt="SREENATH MIKHAEL & HIBA BAVA - Company Directors"
                     width={800}
                     height={600}
                     className="rounded-lg object-contain shadow-lg w-full h-auto"
@@ -196,9 +196,9 @@ export default function BavlivLuxePortfolio() {
                 <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
                   <Card className="border shadow-lg">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-gray-900 mb-2">Sreenath Vazhathottil Udayan</h3>
-                      <p className="text-amber-600 mb-4 font-semibold">Director</p>
-                      <p className="text-gray-600 text-sm leading-relaxed">
+                      <h3 className="text-xl font-bold text-gray-900 mb-2 font-sans">SREENATH MIKHAEL</h3>
+                      <p className="text-amber-600 mb-4 font-semibold font-sans">Director</p>
+                      <p className="text-gray-600 text-sm leading-relaxed font-sans">
                         Experienced fashion professional specializing in bespoke tailoring, wardrobe consultation, and
                         luxury fashion design with expertise in personalized styling solutions.
                       </p>
@@ -206,9 +206,9 @@ export default function BavlivLuxePortfolio() {
                   </Card>
                   <Card className="border shadow-lg">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-gray-900 mb-2">Menoth Bava Hiba Shafna</h3>
-                      <p className="text-amber-600 mb-4 font-semibold">Director</p>
-                      <p className="text-gray-600 text-sm leading-relaxed">
+                      <h3 className="text-xl font-bold text-gray-900 mb-2 font-sans">HIBA BAVA</h3>
+                      <p className="text-amber-600 mb-4 font-semibold font-sans">Director</p>
+                      <p className="text-gray-600 text-sm leading-relaxed font-sans">
                         Fashion stylist and business strategist with expertise in personalized styling and luxury
                         fashion curation, focusing on client transformation and wardrobe optimization.
                       </p>
