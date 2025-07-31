@@ -344,8 +344,8 @@ export default function BavlivLuxePortfolio() {
                   <Phone className="h-5 w-5 text-amber-400 mr-3" />
                   <div>
                     <p className="font-semibold">Phone</p>
-                    <p className="text-gray-300">+91 8129749065</p>
-                    <p className="text-gray-300">+91 8075516338</p>
+                    <p className="text-gray-300">+91 88914 34411</p>
+                    <p className="text-gray-300">+91 79-94311244</p>
                   </div>
                 </div>
                 <div className="flex items-center">

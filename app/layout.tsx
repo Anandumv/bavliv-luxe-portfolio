@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://bavliv-luxe-portfolio-ac4okmtdb-anandus-projects-0ccc8fe6.vercel.app'),
+  metadataBase: new URL('https://bavlivluxe.com'),
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'BAVLIV LUXE | Premium Fashion Solutions',
     description: 'Luxury fashion solutions and bespoke styling services by Sreenath Mikhael & Hiba Bava. Custom wedding tuxedos, personal wardrobe consulting, and made-to-measure garments.',
-    url: 'https://bavliv-luxe-portfolio-ac4okmtdb-anandus-projects-0ccc8fe6.vercel.app',
+    url: 'https://bavlivluxe.com',
     siteName: 'BAVLIV LUXE',
     images: [
       {
