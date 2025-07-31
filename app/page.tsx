@@ -84,17 +84,17 @@ export default function BavlivLuxePortfolio() {
       </nav>
 
       {/* Hero Section */}
-      <section className="pt-20 pb-24 bg-white relative">
-        <div className="container mx-auto px-4 sm:px-6">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[70vh] lg:min-h-[80vh]">
+      <section className="min-h-screen bg-gradient-to-br from-white via-gray-50 to-white relative flex items-center">
+        <div className="container mx-auto px-4 sm:px-6 pt-20">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[calc(100vh-5rem)]">
             {/* Left Side - Both Founders Together */}
             <div className="text-center lg:text-left order-2 lg:order-1">
-              <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 mx-auto lg:mx-0 mb-6 lg:mb-8">
+              <div className="relative w-72 h-72 sm:w-96 sm:h-96 lg:w-[500px] lg:h-[500px] mx-auto lg:mx-0 mb-6 lg:mb-8">
                 <Image
                   src="/images/founders.jpg"
                   alt="Sreenath Mikhael & Hiba Bava - Co-founders of BAVLIV LUXE PRIVATE LIMITED"
-                  width={384}
-                  height={384}
+                  width={500}
+                  height={500}
                   className="rounded-lg object-cover shadow-2xl w-full h-full"
                   priority
                 />
@@ -102,23 +102,23 @@ export default function BavlivLuxePortfolio() {
             </div>
 
             {/* Right Side - Brand Identity */}
-            <div className="text-center lg:text-left order-1 lg:order-2 bg-white p-4 sm:p-6 lg:p-8 rounded-lg">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 lg:mb-6 leading-tight">
+            <div className="text-center lg:text-left order-1 lg:order-2 bg-white/95 backdrop-blur-sm p-6 sm:p-8 lg:p-10 rounded-xl shadow-lg">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 lg:mb-8 leading-tight">
                 BAVLIV LUXE
-                <span className="block text-lg sm:text-xl font-normal text-gray-600 mt-2">PRIVATE LIMITED</span>
-                <span className="block text-sm sm:text-base font-light text-amber-600 mt-1">Premium Fashion Solutions</span>
+                <span className="block text-xl sm:text-2xl font-normal text-gray-600 mt-3">PRIVATE LIMITED</span>
+                <span className="block text-base sm:text-lg font-light text-amber-600 mt-2">Premium Fashion Solutions</span>
               </h1>
-              <div className="space-y-3 lg:space-y-4 mb-6 lg:mb-8">
-                <h2 className="text-xl sm:text-2xl font-bold text-gray-900">Sreenath Mikhael & Hiba Bava</h2>
-                <p className="text-base sm:text-lg text-amber-600 font-semibold">Co-Founders & Creative Directors</p>
-                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+              <div className="space-y-4 lg:space-y-6 mb-8 lg:mb-10">
+                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">Sreenath Mikhael & Hiba Bava</h2>
+                <p className="text-lg sm:text-xl text-amber-600 font-semibold">Co-Founders & Creative Directors</p>
+                <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
                   Premium Fashion Solutions & Bespoke Styling Services specializing in personalized wardrobe styling,
                   tailoring fashion to individuality with precision and professionalism.
                 </p>
               </div>
               <Link href="#legal">
-                <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-6 sm:px-8 py-3 w-full sm:w-auto">
-                  <ExternalLink className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-white px-8 sm:px-10 py-4 text-lg w-full sm:w-auto">
+                  <ExternalLink className="mr-3 h-5 w-5" />
                   View Company Information
                 </Button>
               </Link>
