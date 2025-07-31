@@ -366,23 +366,23 @@ export default function BavlivLuxePortfolio() {
                   <div className="space-y-3">
                     <div className="flex justify-between">
                       <span className="text-gray-400">Account Name</span>
-                      <span className="text-white">DANY WENS LLP</span>
+                      <span className="text-white">XXXX XXXX XXXX</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-gray-400">Account Number</span>
-                      <span className="text-white">50200110173500</span>
+                      <span className="text-white">XXXX XXXX XXXX XXXX</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-gray-400">Bank</span>
-                      <span className="text-white">HDFC Bank Ltd.</span>
+                      <span className="text-white">XXXX XXXX XXXX</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-gray-400">Branch</span>
-                      <span className="text-white">Thiruvillamala</span>
+                      <span className="text-white">XXXX XXXX XXXX</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-gray-400">IFSC Code</span>
-                      <Badge variant="secondary">HDFC0001551</Badge>
+                      <Badge variant="secondary">XXXX XXXX XXXX</Badge>
                     </div>
                   </div>
                 </CardContent>
