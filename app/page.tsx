@@ -370,10 +370,12 @@ export default function BavlivLuxePortfolio() {
                     </div>
                     <div className="space-y-3">
                       <div className="flex items-center justify-center">
-                        <Button className="bg-amber-600 hover:bg-amber-700 text-white w-full">
-                          <Mail className="h-4 w-4 mr-2" />
-                          Send Enquiry
-                        </Button>
+                        <Link href="mailto:bavlivluxe@gmail.com">
+                          <Button className="bg-amber-600 hover:bg-amber-700 text-white w-full">
+                            <Mail className="h-4 w-4 mr-2" />
+                            Send Enquiry
+                          </Button>
+                        </Link>
                       </div>
                       <div className="text-center">
                         <p className="text-xs text-gray-500">Available for consultations by appointment</p>
