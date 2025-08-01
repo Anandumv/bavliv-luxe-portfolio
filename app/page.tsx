@@ -360,29 +360,24 @@ export default function BavlivLuxePortfolio() {
               </div>
             </div>
             <div>
-              <h3 className="text-2xl font-bold mb-6">Business Details</h3>
+              <h3 className="text-2xl font-bold mb-6">Enquiry & Booking</h3>
               <Card className="bg-gray-800 border-gray-700">
                 <CardContent className="p-6">
-                  <div className="space-y-3">
-                    <div className="flex justify-between">
-                      <span className="text-gray-400">Account Name</span>
-                      <span className="text-white">XXXX XXXX XXXX</span>
+                  <div className="space-y-4">
+                    <div className="text-center">
+                      <p className="text-gray-300 mb-4">Ready to transform your style?</p>
+                      <p className="text-sm text-gray-400 mb-6">Contact us for consultations, bookings, and pricing information</p>
                     </div>
-                    <div className="flex justify-between">
-                      <span className="text-gray-400">Account Number</span>
-                      <span className="text-white">XXXX XXXX XXXX XXXX</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-gray-400">Bank</span>
-                      <span className="text-white">XXXX XXXX XXXX</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-gray-400">Branch</span>
-                      <span className="text-white">XXXX XXXX XXXX</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-gray-400">IFSC Code</span>
-                      <Badge variant="secondary">XXXX XXXX XXXX</Badge>
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-center">
+                        <Button className="bg-amber-600 hover:bg-amber-700 text-white w-full">
+                          <Mail className="h-4 w-4 mr-2" />
+                          Send Enquiry
+                        </Button>
+                      </div>
+                      <div className="text-center">
+                        <p className="text-xs text-gray-500">Available for consultations by appointment</p>
+                      </div>
                     </div>
                   </div>
                 </CardContent>
