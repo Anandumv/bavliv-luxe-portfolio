@@ -109,7 +109,7 @@ export default function BavlivLuxePortfolio() {
                 <span className="block text-sm sm:text-base font-light text-amber-600 mt-1">Premium Fashion Solutions</span>
               </h1>
               <div className="space-y-3 lg:space-y-4 mb-6 lg:mb-8">
-                <h2 className="text-xl sm:text-2xl font-bold text-gray-900 font-sans">SREENATH MIKHAEL & HIBA BAVA</h2>
+                <h2 className="text-xl sm:text-2xl text-gray-900 font-sans">SREENATH MIKHAEL & HIBA BAVA</h2>
                 <p className="text-base sm:text-lg text-amber-600 font-semibold font-sans">Co-Founders & Creative Directors</p>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Premium Fashion Solutions & Bespoke Styling Services specializing in personalized wardrobe styling,
@@ -196,7 +196,7 @@ export default function BavlivLuxePortfolio() {
                 <div className="grid sm:grid-cols-2 gap-6 sm:gap-8">
                   <Card className="border shadow-lg">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-gray-900 mb-2 font-sans">SREENATH MIKHAEL</h3>
+                      <h3 className="text-xl text-gray-900 mb-2 font-sans">SREENATH MIKHAEL</h3>
                       <p className="text-amber-600 mb-4 font-semibold font-sans">Director</p>
                       <p className="text-gray-600 text-sm leading-relaxed font-sans">
                         Experienced fashion professional specializing in bespoke tailoring, wardrobe consultation, and
@@ -206,7 +206,7 @@ export default function BavlivLuxePortfolio() {
                   </Card>
                   <Card className="border shadow-lg">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-gray-900 mb-2 font-sans">HIBA BAVA</h3>
+                      <h3 className="text-xl text-gray-900 mb-2 font-sans">HIBA BAVA</h3>
                       <p className="text-amber-600 mb-4 font-semibold font-sans">Director</p>
                       <p className="text-gray-600 text-sm leading-relaxed font-sans">
                         Fashion stylist and business strategist with expertise in personalized styling and luxury
@@ -286,8 +286,8 @@ export default function BavlivLuxePortfolio() {
                 <div className="w-16 h-16 mx-auto mb-4 bg-amber-100 rounded-full flex items-center justify-center">
                   <Shirt className="h-8 w-8 text-amber-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Custom Wedding Tuxedos</h3>
-                <p className="text-gray-600">Bespoke tuxedos tailored to perfection for your special day</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Custom Wedding Attire</h3>
+                <p className="text-gray-600">Bespoke wedding attire's tailored to perfection for your special day</p>
               </CardContent>
             </Card>
 
@@ -296,7 +296,7 @@ export default function BavlivLuxePortfolio() {
                 <div className="w-16 h-16 mx-auto mb-4 bg-amber-100 rounded-full flex items-center justify-center">
                   <Users className="h-8 w-8 text-amber-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Personal Wardrobe Consulting</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Personalised Wardrobe Consultation</h3>
                 <p className="text-gray-600">Comprehensive styling based on lifestyle, physique, and skin tone</p>
               </CardContent>
             </Card>
