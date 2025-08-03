@@ -105,7 +105,6 @@ export default function BavlivLuxePortfolio() {
             <div className="text-center lg:text-left order-1 lg:order-2 bg-white p-4 sm:p-6 lg:p-8 rounded-lg">
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 lg:mb-6 leading-tight">
                 BAVLIV LUXE
-                <span className="block text-lg sm:text-xl font-normal text-gray-600 mt-2">PRIVATE LIMITED</span>
                 <span className="block text-sm sm:text-base font-light text-amber-600 mt-1">Premium Fashion Solutions</span>
               </h1>
               <div className="space-y-3 lg:space-y-4 mb-6 lg:mb-8">
