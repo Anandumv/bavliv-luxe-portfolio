@@ -5,7 +5,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Mail, Phone, MapPin, ExternalLink, Shirt, Users, Scissors, Sparkles, Menu, X } from "lucide-react"
+import { Mail, Phone, MapPin, ExternalLink, Shirt, Users, Scissors, Sparkles, Menu, X, Instagram } from "lucide-react"
 import { useState } from "react"
 
 export default function BavlivLuxePortfolio() {
@@ -17,7 +17,7 @@ export default function BavlivLuxePortfolio() {
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
         <div className="container mx-auto px-4 sm:px-6 py-4">
           <div className="flex items-center justify-between">
-            <div className="text-xl sm:text-2xl font-bold text-gray-900">BAVLIV LUXE</div>
+            <div className="text-xl sm:text-2xl font-bold text-gray-900">BAVLIV LUXE Pvt Ltd</div>
             
             {/* Desktop Navigation */}
             <div className="hidden md:flex space-x-8">
@@ -150,7 +150,7 @@ export default function BavlivLuxePortfolio() {
             <h2 className="text-3xl sm:text-4xl font-bold mb-8 sm:mb-12">Our Journey</h2>
             <div className="text-base sm:text-lg leading-relaxed space-y-4 sm:space-y-6">
               <p>
-                Bavliv Luxe Pvt. Ltd. is not just a fashion entity—it is the creative embodiment of two kindred spirits,
+                HSM ATELIER is not just a fashion entity—it is the creative embodiment of two kindred spirits,
                 <span className="text-amber-400 font-sans"> SREENATH MIKHAEL</span> and{" "}
                 <span className="text-amber-400 font-sans">HIBA BAVA</span>, who crossed paths during their formative years in
                 fashion education.
@@ -355,6 +355,24 @@ export default function BavlivLuxePortfolio() {
                     <p className="text-gray-300">sreenathmikhael@gmail.com</p>
                     <p className="text-gray-300">info@bavlivluxe.com</p>
                     <p className="text-gray-300">bavlivluxe@gmail.com</p>
+                  </div>
+                </div>
+                <div className="flex items-center">
+                  <Instagram className="h-5 w-5 text-amber-400 mr-3" />
+                  <div>
+                    <p className="font-semibold">Instagram</p>
+                    <Link href="https://www.instagram.com/hsmatelier?igsh=MWZiendxYnpqY3E2ZA==" target="_blank" className="text-gray-300 hover:text-amber-400 transition-colors">
+                      @hsmatelier
+                    </Link>
+                  </div>
+                </div>
+                <div className="flex items-center">
+                  <Phone className="h-5 w-5 text-amber-400 mr-3" />
+                  <div>
+                    <p className="font-semibold">WhatsApp</p>
+                    <Link href="https://wa.me/918891434411" target="_blank" className="text-gray-300 hover:text-amber-400 transition-colors">
+                      +91 88914 34411
+                    </Link>
                   </div>
                 </div>
               </div>
